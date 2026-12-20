@@ -1,8 +1,8 @@
 {
-  "updatedAtKST": "2026-12-20 04:04:37",
+  "updatedAtKST": "2026-12-21 04:15:22",
   "birthProfile": "1978-12-07 08:00 (양력/진시)",
   "today": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "status": "success",
     "score": null,
     "luckyColor": null,
@@ -12,8 +12,7 @@
       "frameUrl": "https://www.shinhanlife.co.kr/hp/cdhg0140.do",
       "allFrames": [
         "https://www.shinhanlife.co.kr/hp/cdhg0140.do",
-        "https://shinhanlife.sinbiun.com/unse/saju/saju.php?unse_code=A106",
-        "about:blank"
+        "https://shinhanlife.sinbiun.com/unse/saju/saju.php?unse_code=A106"
       ],
       "pageScan": {
         "currentUrl": "https://www.shinhanlife.co.kr/hp/cdhg0130.do",
@@ -487,7 +486,7 @@
         ]
       },
       "formAction": {
-        "clicked": "2026 건강운세\n\n이달의 건강흐름을 확인 해보세요.\n\nN E W",
+        "clicked": "2027 건강운세\n\n이달의 건강흐름을 확인 해보세요.\n\nN E W",
         "inputCount": 2,
         "inputs": [
           {
@@ -511,7 +510,7 @@
     }
   },
   "tomorrow": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "status": "success",
     "score": null,
     "luckyColor": null,
