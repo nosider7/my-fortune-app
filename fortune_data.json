@@ -1,8 +1,8 @@
 {
-  "updatedAtKST": "2026-12-28 04:38:14",
+  "updatedAtKST": "2026-12-29 09:09:45",
   "birthProfile": "1978-12-07 08:00 (양력/진시)",
   "today": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "status": "success",
     "score": null,
     "luckyColor": null,
@@ -510,7 +510,7 @@
     }
   },
   "tomorrow": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "status": "success",
     "score": null,
     "luckyColor": null,
